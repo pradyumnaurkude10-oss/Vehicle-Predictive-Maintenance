@@ -1,4 +1,4 @@
-# 🚗 Vehicle Predictive Maintenance using Databricks, PySpark & Machine Learning
+# 🚗 AI Powered Vehicle Predictive Maintenance using Databricks, PySpark & Machine Learning
 
 ## 📌 Project Overview
 
